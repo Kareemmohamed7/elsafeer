@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>السفير للورقيات - الصفحة الرئيسية</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body id="homePage">
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">السفير <span>للورقيات</span></a>
+      <nav class="nav-menu">
+        <a href="cleaning.html" class="nav-link">منظفات</a>
+        <a href="paper.html" class="nav-link">ورقيات</a>
+        <a href="cosmetics.html" class="nav-link">مستحضرات تجميل</a>
+        <a href="household.html" class="nav-link">أدوات منزلية</a>
+        <a href="#contact" class="nav-link">تواصل معنا</a>
+      </nav>
+      <div class="header-actions">
+        <a href="favourite.html" class="icon-btn">❤️ <span class="badge fav-count-badge">0</span></a>
+        <a href="shop.html" class="icon-btn">🛒 <span class="badge cart-count-badge">0</span></a>
+        <button class="hamburger-btn" id="hamburgerBtn">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="overlay" id="overlay"></div>
+  <div class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav-header">
+      <span class="brand-logo">السفير</span>
+      <button class="close-nav-btn" id="closeNavBtn">✕</button>
+    </div>
+    <ul class="mobile-nav-list">
+      <li><a href="cleaning.html" class="nav-link">منظفات</a></li>
+      <li><a href="paper.html" class="nav-link">ورقيات</a></li>
+      <li><a href="cosmetics.html" class="nav-link">مستحضرات تجميل</a></li>
+      <li><a href="household.html" class="nav-link">أدوات منزلية</a></li>
+      <li><a href="#contact" class="nav-link">تواصل معنا</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container hero-wrapper">
+      <div>
+        <h1 class="hero-title animated-text">
+          السفير <span class="highlight-red">للورقيات</span>
+        </h1>
+        <p class="hero-subtitle animated-subtitle">
+          خبرة 10 سنين وأكثر في مجال المنظفات والورقيات ومستحضرات التجميل وكل ما يخص البيت
+        </p>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1583947215259-38e31be8751f?w=800" alt="السفير للورقيات" class="hero-banner-img" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Cleaning Products -->
+  <section class="section-padding">
+    <div class="container">
+      <h2 class="section-title">منظفات</h2>
+      <div class="product-grid" id="cleaning-grid"></div>
+      <div class="btn-center-container">
+        <button class="btn-primary-outline" id="cleaning-btn">عرض المزيد</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Paper Products -->
+  <section class="section-padding" style="background: var(--bg-white);">
+    <div class="container">
+      <h2 class="section-title">ورقيات</h2>
+      <div class="product-grid" id="paper-grid"></div>
+      <div class="btn-center-container">
+        <button class="btn-primary-outline" id="paper-btn">عرض المزيد</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cosmetics Products -->
+  <section class="section-padding">
+    <div class="container">
+      <h2 class="section-title">مستحضرات تجميل</h2>
+      <div class="product-grid" id="cosmetics-grid"></div>
+      <div class="btn-center-container">
+        <button class="btn-primary-outline" id="cosmetics-btn">عرض المزيد</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Household Products -->
+  <section class="section-padding" style="background: var(--bg-white);">
+    <div class="container">
+      <h2 class="section-title">أدوات منزلية</h2>
+      <div class="product-grid" id="household-grid"></div>
+      <div class="btn-center-container">
+        <button class="btn-primary-outline" id="household-btn">عرض المزيد</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="section-padding">
+    <div class="container">
+      <h2 class="section-title">آراء العملاء</h2>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="reviewer-meta">
+            <div class="avatar">م أ</div>
+            <div>
+              <h4>محمد أحمد</h4>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+          <p>"منتجات ممتازة والأسعار مناسبة جدًا والتعامل ممتاز."</p>
+        </div>
+        <div class="review-card">
+          <div class="reviewer-meta">
+            <div class="avatar">س م</div>
+            <div>
+              <h4>سارة محمود</h4>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+          <p>"سرعة توصيل وجودة المنتجات الورقية رائعة، أنصح بالتعامل معهم."</p>
+        </div>
+        <div class="review-card">
+          <div class="reviewer-meta">
+            <div class="avatar">ع ح</div>
+            <div>
+              <h4>علي حسن</h4>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+          <p>"أفضل متجر لشراء المستلزمات المنزلية والمنظفات بأسعار الجملة."</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+<section class="section-padding" id="contact" style="background: var(--bg-white);">
+  <div class="container">
+    <h2 class="section-title">تواصل معنا</h2>
+    <form class="contact-form" id="contactForm" novalidate>
+      <div class="form-group">
+        <label for="name">الاسم</label>
+        <input type="text" id="name" name="user_name" class="form-control" placeholder="أدخل اسمك" required />
+        <div class="error-message"></div>
+      </div>
+      <div class="form-group">
+        <label for="phone">رقم الهاتف</label>
+        <input type="text" id="phone" name="user_phone" class="form-control" placeholder="أدخل رقم الهاتف" />
+        <div class="error-message"></div>
+      </div>
+      <div class="form-group">
+        <label for="email">البريد الإلكتروني</label>
+        <input type="email" id="email" name="user_email" class="form-control" placeholder="example@domain.com" required />
+        <div class="error-message"></div>
+      </div>
+      <div class="form-group">
+        <label for="message">الرسالة</label>
+        <textarea id="message" name="message" rows="4" class="form-control" placeholder="اكتب رسالتك هنا..." required></textarea>
+        <div class="error-message"></div>
+      </div>
+      <button type="submit" id="submitBtn" class="submit-btn">إرسال</button>
+      <p id="formStatus" style="margin-top: 15px; font-weight: bold;"></p>
+    </form>
+  </div>
+</section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3 class="footer-title">السفير للورقيات</h3>
+        <p>ورقيات ومنظفات ومستحضرات تجميل وكل ما يخص البيت.</p>
+      </div>
+      <div>
+        <h3 class="footer-title">التواصل</h3>
+        <ul class="footer-links">
+          <li>📍 المنوفيه , قويسنا </li>
+          <li>📞 01068642659</li>
+          <li>✉️ mohamedelsaffer@gmail.com</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-title">الأقسام</h3>
+        <ul class="footer-links">
+          <li><a href="cleaning.html">منظفات</a></li>
+          <li><a href="paper.html">ورقيات</a></li>
+          <li><a href="cosmetics.html">مستحضرات تجميل</a></li>
+          <li><a href="household.html">أدوات منزلية</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+<!--  -->
+
+
+<!-- button down to up  -->
+
+<button id="backToTop" class="back-to-top" aria-label="العودة للأعلى">
+  &#8679; <!-- سهم للأعلى -->
+</button>
+
+
+
+
+
+  <!--  -->
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/favourite.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

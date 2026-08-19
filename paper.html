@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>قسم الورقيات - السفير للورقيات</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body id="categoryPage" data-category="paper">
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">السفير <span>للورقيات</span></a>
+      <nav class="nav-menu">
+        <a href="cleaning.html" class="nav-link">منظفات</a>
+        <a href="paper.html" class="nav-link active">ورقيات</a>
+        <a href="cosmetics.html" class="nav-link">مستحضرات تجميل</a>
+        <a href="household.html" class="nav-link">أدوات منزلية</a>
+        <a href="index.html#contact" class="nav-link">تواصل معنا</a>
+      </nav>
+      <div class="header-actions">
+        <a href="favourite.html" class="icon-btn" title="المفضلة">❤️ <span class="badge fav-count-badge">0</span></a>
+        <a href="shop.html" class="icon-btn" title="السلة">🛒 <span class="badge cart-count-badge">0</span></a>
+        <button class="hamburger-btn" id="hamburgerBtn">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="overlay" id="overlay"></div>
+  <div class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav-header">
+      <span class="brand-logo">السفير</span>
+      <button class="close-nav-btn" id="closeNavBtn">✕</button>
+    </div>
+    <ul class="mobile-nav-list">
+      <li><a href="cleaning.html" class="nav-link">منظفات</a></li>
+      <li><a href="paper.html" class="nav-link active">ورقيات</a></li>
+      <li><a href="cosmetics.html" class="nav-link">مستحضرات تجميل</a></li>
+      <li><a href="household.html" class="nav-link">أدوات منزلية</a></li>
+      <li><a href="index.html#contact" class="nav-link">تواصل معنا</a></li>
+    </ul>
+  </div>
+
+  <!-- Content -->
+  <main class="section-padding">
+    <div class="container">
+      <h1 class="section-title">قسم الورقيات</h1>
+      <div class="product-grid" id="category-products-grid"></div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3 class="footer-title">السفير للورقيات</h3>
+        <p>ورقيات ومنظفات ومستحضرات تجميل وكل ما يخص البيت.</p>
+      </div>
+      <div>
+        <h3 class="footer-title">التواصل</h3>
+        <ul class="footer-links">
+          <li>📍 القاهرة، مصر</li>
+          <li>📞 01000000000</li>
+          <li>✉️ info@alsafir.com</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-title">الأقسام</h3>
+        <ul class="footer-links">
+          <li><a href="cleaning.html">منظفات</a></li>
+          <li><a href="paper.html">ورقيات</a></li>
+          <li><a href="cosmetics.html">مستحضرات تجميل</a></li>
+          <li><a href="household.html">أدوات منزلية</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>جميع الحقوق محفوظة © 2026 السفير للورقيات</p>
+    </div>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/favourite.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
